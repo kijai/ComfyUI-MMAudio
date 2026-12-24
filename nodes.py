@@ -244,7 +244,6 @@ class MMAudioFeatureUtilsLoader:
                     repo_id="nvidia/bigvgan_v2_44khz_128band_512x",
                     ignore_patterns=["*3m*",],
                     local_dir=nvidia_bigvgan_vocoder_path,
-                    local_dir_use_symlinks=False,
                 )
             
             bigvgan_vocoder = BigVGANv2.from_pretrained(nvidia_bigvgan_vocoder_path).eval().to(device=device, dtype=dtype)
